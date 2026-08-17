@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Victoria Nathaniel — Legal Writer</title>
+<meta name="description" content="Victoria Nathaniel — Nigerian lawyer and legal writer interested in technology, cybersecurity, AI, fintech and commercial law.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+ --navy:#101b2d;
+ --navy2:#17263d;
+ --cream:#f7f4ed;
+ --paper:#fffdf8;
+ --ink:#17202d;
+ --muted:#687385;
+ --line:#dfe3e8;
+ --accent:#b08a52;
+ --accent2:#d5bc91;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"DM Sans",sans-serif;color:var(--ink);background:var(--cream);line-height:1.65}
+a{color:inherit}
+.container{width:min(1120px,calc(100% - 48px));margin:auto}
+nav{position:sticky;top:0;z-index:20;background:rgba(16,27,45,.96);backdrop-filter:blur(12px);color:#fff;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between}
+.logo{font-family:"Libre Baskerville",serif;font-size:15px;letter-spacing:.04em;text-decoration:none}
+.nav-links{display:flex;gap:28px;list-style:none;font-size:13px}
+.nav-links a{text-decoration:none;opacity:.78}
+.nav-links a:hover{opacity:1;color:var(--accent2)}
+.hero{background:var(--navy);color:#fff;padding:110px 0 105px;position:relative;overflow:hidden}
+.hero:after{content:"§";position:absolute;right:7%;top:5%;font-family:"Libre Baskerville",serif;font-size:330px;line-height:1;color:rgba(255,255,255,.035)}
+.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:11px;color:var(--accent2);font-weight:600;margin-bottom:22px}
+h1{font-family:"Libre Baskerville",serif;font-size:clamp(44px,7vw,82px);line-height:1.05;font-weight:400;max-width:820px;position:relative;z-index:1}
+h1 em{color:var(--accent2)}
+.hero-copy{max-width:640px;margin-top:28px;color:#cbd3df;font-size:18px;position:relative;z-index:1}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px;position:relative;z-index:1}
+.btn{display:inline-block;padding:12px 20px;text-decoration:none;border:1px solid rgba(255,255,255,.3);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn:hover{transform:translateY(-1px)}
+section{padding:92px 0}
+.section-head{display:flex;justify-content:space-between;gap:40px;align-items:end;margin-bottom:42px}
+.kicker{text-transform:uppercase;letter-spacing:.16em;font-size:11px;color:var(--accent);font-weight:600;margin-bottom:10px}
+h2{font-family:"Libre Baskerville",serif;font-size:clamp(30px,4vw,46px);font-weight:400;line-height:1.2}
+.lede{max-width:540px;color:var(--muted);font-size:15px}
+.about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:70px;align-items:start}
+.about p{font-size:17px;margin-bottom:18px}
+.pullquote{border-left:3px solid var(--accent);padding:8px 0 8px 24px;margin:30px 0;font-family:"Libre Baskerville",serif;font-size:22px;font-style:italic;color:var(--navy)}
+.facts{border:1px solid var(--line);background:var(--paper);padding:28px}
+.facts h3{font-family:"Libre Baskerville",serif;font-weight:400;margin-bottom:18px}
+.fact{padding:13px 0;border-top:1px solid var(--line);font-size:14px}
+.fact strong{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--accent);margin-bottom:3px}
+.writing{background:var(--paper)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{border:1px solid var(--line);padding:28px;min-height:265px;background:#fff}
+.card:hover{border-color:#c8b28c;transform:translateY(-3px);transition:.2s}
+.card-tag{font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.card h3{font-family:"Libre Baskerville",serif;font-size:22px;font-weight:400;line-height:1.3;margin:18px 0 12px}
+.card p{font-size:14px;color:var(--muted);margin-bottom:24px}
+.card a{font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--navy);font-weight:600;text-decoration:none}
+.note{margin-top:18px;font-size:12px;color:var(--muted)}
+.experience-list{border-top:1px solid var(--line)}
+.exp{display:grid;grid-template-columns:190px 1fr;gap:40px;padding:28px 0;border-bottom:1px solid var(--line)}
+.exp-date{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.exp h3{font-family:"Libre Baskerville",serif;font-size:22px;font-weight:400}
+.exp .role{font-size:13px;color:var(--accent);margin:4px 0 10px}
+.exp p{font-size:14px;color:var(--muted);max-width:720px}
+.interests{background:var(--navy);color:#fff}
+.interest-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,.12)}
+.interest{background:var(--navy);padding:32px}
+.interest span{font-family:"Libre Baskerville",serif;color:var(--accent2);font-size:13px}
+.interest h3{font-family:"Libre Baskerville",serif;font-size:25px;font-weight:400;margin:8px 0}
+.interest p{color:#b9c3d1;font-size:14px}
+.cta{padding:95px 0}
+.cta-box{background:#efe9dc;border:1px solid #ded3bd;padding:55px;display:flex;align-items:center;justify-content:space-between;gap:40px}
+.cta-box p{color:var(--muted);max-width:570px;margin-top:12px}
+footer{background:var(--navy);color:#b9c3d1;padding:35px 0;font-size:12px}
+.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer a{text-decoration:none;color:#fff}
+@media(max-width:800px){
+ .nav-links{display:none}
+ .container{width:min(100% - 32px,1120px)}
+ .hero{padding:82px 0}
+ section{padding:65px 0}
+ .about-grid,.interest-grid{grid-template-columns:1fr}
+ .cards{grid-template-columns:1fr}
+ .exp{grid-template-columns:1fr;gap:6px}
+ .section-head{display:block}
+ .lede{margin-top:14px}
+ .cta-box{padding:35px;display:block}
+ .cta-box .btn{margin-top:22px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+ <div class="container nav-inner">
+  <a class="logo" href="#top">Victoria Nathaniel</a>
+  <ul class="nav-links">
+   <li><a href="#about">About</a></li>
+   <li><a href="#writing">Writing</a></li>
+   <li><a href="#experience">Experience</a></li>
+   <li><a href="#interests">Interests</a></li>
+   <li><a href="#contact">Contact</a></li>
+  </ul>
+ </div>
+</nav>
+
+<header class="hero" id="top">
+ <div class="container">
+  <div class="eyebrow">Law · Technology · Writing</div>
+  <h1>Victoria Nathaniel.</h1>
+  <p class="hero-copy">
+   Barrister-at-law and legal writer interested in the places where law meets technology —
+   particularly cybersecurity, artificial intelligence, fintech, intellectual property and risk governance.
+  </p>
+  <div class="hero-actions">
+   <a class="btn primary" href="#writing">Read my writing</a>
+   <a class="btn" href="mailto:thevictorianathaniel@gmail.com">Get in touch</a>
+  </div>
+ </div>
+</header>
+
+<section id="about">
+ <div class="container">
+  <div class="section-head">
+   <div>
+    <div class="kicker">01 — About</div>
+    <h2>A legal mind with<br>a writer's instinct.</h2>
+   </div>
+   <p class="lede">I like law that has to survive contact with the real world — and writing that makes complicated ideas easier to understand.</p>
+  </div>
+  <div class="about-grid">
+   <div class="about">
+    <p>
+     I am a Nigerian barrister with experience in legal research, legal writing, litigation support
+     and translating complex legal material for wider audiences.
+    </p>
+    <p>
+     My interests sit at the intersection of traditional legal practice and emerging technology,
+     with a particular focus on cybersecurity, data privacy, artificial intelligence, fintech,
+     intellectual property and risk governance.
+    </p>
+    <div class="pullquote">
+     “The best legal writing is precise enough for a lawyer and clear enough for everyone else.”
+    </div>
+    <p>
+     Before qualifying, I also worked as a legal/content writer, researching and scripting
+     courtroom cases for a YouTube channel with more than 500,000 subscribers. That experience
+     taught me to make accuracy and clarity work together.
+    </p>
+   </div>
+   <aside class="facts">
+    <h3>At a glance</h3>
+    <div class="fact"><strong>Education</strong>Nigerian Law School, Yola — B.L., Second Class Honours</div>
+    <div class="fact"><strong>LL.B</strong>Nnamdi Azikiwe University — Bachelor of Laws (LL.B)</div>
+    <div class="fact"><strong>Current focus</strong>Cybersecurity · AI · FinTech · Risk & Compliance</div>
+    <div class="fact"><strong>Based</strong>Lagos, Nigeria</div>
+    <div class="fact"><strong>Email</strong><a href="mailto:thevictorianathaniel@gmail.com">thevictorianathaniel@gmail.com</a></div>
+   </aside>
+  </div>
+ </div>
+</section>
+
+<section class="writing" id="writing">
+ <div class="container">
+  <div class="section-head">
+   <div>
+    <div class="kicker">02 — Selected writing</div>
+    <h2>Research, explained<br><em>clearly.</em></h2>
+   </div>
+   <p class="lede">A small legal-writing portfolio focused on technology and contemporary legal questions.</p>
+  </div>
+  <div class="cards">
+   
+   <article class="card">
+    <div class="card-tag">Cybersecurity & Data Privacy</div>
+    <h3>The Four Minutes Before the Wire Transfer</h3>
+    <p>Cybersecurity law for Nigerian businesses — what the law requires, and what most companies get wrong before it's too late.</p>
+    <a href="articles/cybersecurity-law-nigerian-businesses.html">Read the article →</a>
+   </article>
+   <article class="card">
+    <div class="card-tag">AI & Law</div>
+    <h3>Protecting Children Online</h3>
+    <p>Nigeria's legal gaps in the age of AI, and what stronger protection for children online could look like.</p>
+    <a href="articles/protecting-children-online.html">Read the article →</a>
+   </article>
+   <article class="card">
+    <div class="card-tag">FinTech & Regulation</div>
+    <h3>More writing on the way</h3>
+    <p>A piece on fintech, banking law, compliance and digital finance is in the works — check back soon.</p>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section id="experience">
+ <div class="container">
+  <div class="section-head">
+   <div>
+    <div class="kicker">03 — Experience</div>
+    <h2>Where I have<br>done the work.</h2>
+   </div>
+  </div>
+  <div class="experience-list">
+   <div class="exp">
+    <div class="exp-date">Sep–Oct 2025</div>
+    <div>
+     <h3>Mustapha & Associates (Amaya Chambers)</h3>
+     <div class="role">Law School Extern · Jimeta, Yola</div>
+     <p>Researched property-law frameworks relating to mortgages and leases, contributed to a paper on climate finance in Nigeria, maintained client confidentiality and filed court processes in Adamawa State.</p>
+    </div>
+   </div>
+   <div class="exp">
+    <div class="exp-date">Aug 2024–Mar 2025</div>
+    <div>
+     <h3>Court Cam</h3>
+     <div class="role">Content / Legal Writer · Remote</div>
+     <p>Researched and scripted breakdowns of court cases and courtroom moments for a YouTube channel with more than 500,000 subscribers, translating legal procedure and case outcomes into accessible narratives while maintaining legal accuracy.</p>
+    </div>
+   </div>
+   <div class="exp">
+    <div class="exp-date">Selected writing work</div>
+    <div>
+     <h3>Fugitive Crime</h3>
+     <div class="role">Legal / Research Writer · YouTube</div>
+     <p>Researched and developed scripts breaking down police investigations, criminal cases and the legal processes surrounding them for a YouTube audience of about 100,000 subscribers.</p>
+    </div>
+   </div>
+   <div class="exp">
+    <div class="exp-date">Dec 2021–Mar 2022</div>
+    <div>
+     <h3>Captain Words Ltd</h3>
+     <div class="role">Content Writer · Remote</div>
+     <p>Produced researched, brand-aligned content for clients including legal brands, adapting complex subject matter to different audiences and briefs.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="interests" id="interests">
+ <div class="container">
+  <div class="section-head">
+   <div>
+    <div class="kicker">04 — Legal interests</div>
+    <h2>Where I am<br>looking next.</h2>
+   </div>
+   <p class="lede" style="color:#b9c3d1">Areas I am actively building knowledge and experience in.</p>
+  </div>
+  <div class="interest-grid">
+   <div class="interest"><span>01</span><h3>Cybersecurity & Data Privacy</h3><p>Cyber incidents, privacy obligations, security awareness, risk and regulatory response.</p></div>
+   <div class="interest"><span>02</span><h3>Artificial Intelligence</h3><p>AI governance, accountability, automated decision-making and the rule of law.</p></div>
+   <div class="interest"><span>03</span><h3>FinTech & Banking</h3><p>Digital finance, financial regulation, compliance and the legal questions created by new financial technologies.</p></div>
+   <div class="interest"><span>04</span><h3>IP & Media</h3><p>Intellectual property, media and entertainment law, and the relationship between law and creative industries.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="credentials">
+ <div class="container">
+  <div class="section-head">
+   <div>
+    <div class="kicker">05 — Beyond the CV</div>
+    <h2>I take writing<br><em>seriously.</em></h2>
+   </div>
+   <p class="lede">The writing side of my background is not separate from my legal work. It is part of how I research, think and communicate.</p>
+  </div>
+  <div class="cards">
+   <article class="card"><div class="card-tag">Legal Writing</div><h3>The Advocate</h3><p>Edited and reviewed articles, case commentaries and legal opinion pieces for the Faculty of Law's official magazine.</p></article>
+   <article class="card"><div class="card-tag">Leadership</div><h3>ZIKLAW Writers Association</h3><p>Co-led a legal and creative writing association, organising writing workshops and peer-review sessions.</p></article>
+   <article class="card"><div class="card-tag">Side Hobby · Pet Project</div><h3>Being Single with Tori</h3><p>A fun newsletter I run because I like writing about life, relationships and the absurd little things that happen in your twenties. It is deliberately not a law publication — just a reminder that there is a person behind the CV.</p><a href="#" onclick="return false;">Add newsletter link →</a></article>
+  </div>
+ </div>
+</section>
+
+<section class="cta" id="contact">
+ <div class="container">
+  <div class="cta-box">
+   <div>
+    <div class="kicker">06 — Contact</div>
+    <h2>Let's talk law.</h2>
+    <p>If you are reviewing applications, discussing legal writing, or simply want to connect, I would be glad to hear from you.</p>
+   </div>
+   <div>
+    <a class="btn primary" href="mailto:thevictorianathaniel@gmail.com">Email Victoria</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <div class="container footer-inner">
+  <div>© 2026 Victoria Nathaniel </div>
+  <div>
+   <a href="mailto:thevictorianathaniel@gmail.com">Email</a>
+   &nbsp; · &nbsp;
+   <a href="https://www.linkedin.com/in/the-victoria-nathaniel/" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+ </div>
+</footer>
+
+</body>
+</html>
